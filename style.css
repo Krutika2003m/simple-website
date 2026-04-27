@@ -1,0 +1,13 @@
+html, body {
+  margin: 2rem;
+  padding: 0;
+  max-width: 100vw;
+  
+}
+.maindiv{
+    height: 110px;
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    margin-left: 2rem;
+}
